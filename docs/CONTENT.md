@@ -1,6 +1,6 @@
 # Content & Authoring Guide
 
-This is Jian Xu's personalized English homepage. Edit verified content, build locally, and review before updating the existing public ChatGPT Sites deployment. The owner requested public access on December 9, 2026. Local edits and builds do not publish. GitHub Pages is an optional future destination.
+This is Jian Xu's personalized English homepage. Source is published on branch `main` of [open-jian/open-jian.github.io](https://github.com/open-jian/open-jian.github.io). Edit verified content, build locally, and review before pushing. The GitHub Actions workflow targets `https://open-jian.github.io`; Verify workflow completion and the published page after deployment. The public ChatGPT Sites deployment is independent: GitHub pushes do not update it. Local edits and builds do not publish either destination.
 
 ## Files and configuration
 
@@ -17,7 +17,7 @@ This is Jian Xu's personalized English homepage. Edit verified content, build lo
 
 The single page is `src/pages/index.astro`. Preserve About → Publications → My journey and header anchors `/#about`, `/#publications`, `/#journey`. Research interests and projects remain hidden; other unprovided sections stay empty and disabled.
 
-Keep `site.url` consistent with `site` in `astro.config.mjs`. The current URL is `https://jian-xu.lovexujian1995.chatgpt.site`. Empty social fields are hidden. The owner requested removal of the entire footer: keep `site.showFooter` and `site.showTemplateCredit` false. Preserve attribution and licenses in the repository. Analytics is disabled with an empty `site.analyticsId`.
+Keep `site.url` consistent with `site` in `astro.config.mjs`. Both are configured for the GitHub Pages target `https://open-jian.github.io`, using the default `/` base for this user site. Empty social fields are hidden. The owner requested removal of the entire footer: keep `site.showFooter` and `site.showTemplateCredit` false. Preserve attribution and licenses in the repository. Analytics is disabled with an empty `site.analyticsId`.
 
 ## Hero and portrait
 
@@ -76,8 +76,8 @@ npm run build
 npm run preview -- --host 127.0.0.1
 ```
 
-Review desktop/mobile wrapping, full author lists, image proportions, and links. The build produces `dist/`. `.openai/hosting.json` identifies the existing public Sites project; keep that access setting unless the owner requests a change.
+Review desktop/mobile wrapping, full author lists, image proportions, and links. The build produces `dist/`. Source is on `main` in [open-jian/open-jian.github.io](https://github.com/open-jian/open-jian.github.io). `.github/workflows/deploy.yml` runs `npm ci` and `npm run build`, uploads `dist/`, and deploys with `actions/deploy-pages` on pushes to `main` or a manual trigger. GitHub Pages must use GitHub Actions as its source. Verify workflow completion and the published page after deployment; a successful source push alone does not confirm publication. No custom-domain CNAME is supplied.
 
-No GitHub repository has been created or pushed by this setup. For later GitHub Pages hosting, configure the repository and update both site URL settings; the included Pages workflow then builds on pushes to `main`. A project site under `/repo/` additionally needs Astro `base` and base-aware page, font, and image URLs. No custom-domain CNAME is supplied.
+`.openai/hosting.json` identifies the separate public Sites project at `https://jian-xu.lovexujian1995.chatgpt.site`; keep its access setting unless the owner requests a change. Updating Sites requires its own publication step. A GitHub push or Pages deployment does not update Sites, and a local build does not publish either destination.
 
 Scholar citation fetching is off: `googleScholar.enabled` is false and `statsUrl` is empty. The crawler workflow has only a manual trigger. If later requested, configure `GOOGLE_SCHOLAR_ID`, run the workflow, set the resulting citation JSON URL and paper IDs, then enable it. Do not add a recurring schedule implicitly.

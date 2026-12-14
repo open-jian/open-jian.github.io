@@ -7,8 +7,8 @@ Jian Xu's English academic homepage, based on Feiye and Astro 5. Preserve verifi
 - Use Node 20.20 or compatible newer Node; `npm ci`, `npm run build`, and `npm run dev -- --host 127.0.0.1` are the main commands.
 - Static output is `dist/`. The single page is `src/pages/index.astro`; identity and visibility are in `src/config.ts`; shared styles are in `src/styles/global.css`.
 - Content lives in `src/data/*.json` and `src/data/intro.md`. Read `docs/CONTENT.md` before editing it.
-- The current ChatGPT Sites deployment is public at `https://jian-xu.lovexujian1995.chatgpt.site`, as requested by the owner on December 9, 2026; `.openai/hosting.json` identifies the project. Preserve public access unless the owner requests a change. Local builds do not deploy.
-- GitHub Pages is an optional later destination. No GitHub repository has been created or pushed by this setup.
+- Source is published on branch `main` of `open-jian/open-jian.github.io`. The target URL is `https://open-jian.github.io`; `.github/workflows/deploy.yml` builds and deploys through GitHub Actions on pushes to `main` or a manual trigger. Verify workflow completion and the published page after deployment; a successful source push alone does not confirm publication.
+- The independent ChatGPT Sites deployment is public at `https://jian-xu.lovexujian1995.chatgpt.site`, as requested by the owner on December 9, 2026; `.openai/hosting.json` identifies that project. Preserve its public access unless the owner requests a change. GitHub pushes do not update Sites; Sites requires its own publication step. Local builds do not deploy either destination.
 - No runtime server, database, blog, RSS, or content collections.
 
 ## Current design
