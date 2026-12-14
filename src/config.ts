@@ -19,7 +19,7 @@ export const site = {
 
 export const author = {
   name: "JIAN XU",
-  /** Unretouched 1000px seaside crop, displayed as a circle like the Scholar profile. */
+  /** Unretouched seaside crop: square homepage portrait and auto-generated circular favicon. */
   avatar: "/images/jian-seaside-circle.jpg",
   bio: "Ph.D. Student in Computer Science and Engineering, University of Texas at Arlington",
   location: "",

@@ -8,10 +8,10 @@ import experience from "../data/experience.json";
 // Only the display is combined; gaps between roles are preserved in the dates.
 const entries = [
   ...(homePage.sections.education ? education.map((item) => ({
-    ...item, organization: item.school,
+    ...item, organization: item.school, category: "Education", kind: "education",
   })) : []),
   ...(homePage.sections.experience ? experience.map((item) => ({
-    ...item, organization: item.company,
+    ...item, organization: item.company, category: "Experience", kind: "experience",
   })) : []),
 ].sort((a, b) => b.startYear - a.startYear);
 ---
@@ -34,7 +34,10 @@ const entries = [
                 <h3 class="timeline-organization">
                   <a href={item.url} title={item.organization}>{item.displayName}</a>
                 </h3>
-                <span class="timeline-date">{item.date}</span>
+                <span class="timeline-meta">
+                  <span class:list={["timeline-category", `timeline-category-${item.kind}`]}>{item.category}</span>
+                  <span class="timeline-date">{item.date}</span>
+                </span>
               </div>
               <p class="timeline-role">
                 {item.title}{item.description && <span class="timeline-detail">{`, ${item.description}`}</span>}
