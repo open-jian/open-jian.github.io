@@ -47,7 +47,7 @@ Jian Xu's English academic homepage, based on Feiye and Astro 5. Preserve verifi
 - `src/components/Timeline.astro` merges education and experience by `startYear`, newest first. Preserve the owner's dates, roles, qualifications, and gaps. Display University of Electronic Science and Technology of China in full, without the UESTC abbreviation.
 - Keep the line-and-node timeline and compact 32–48px institution/company logos. Sources are in `docs/LOGO-SOURCES.md`.
 - Logos remain transparent, path-based SVGs with original geometry. Do not embed bitmaps in SVG wrappers or add rectangular backgrounds.
-- Keep organization and date on the first line, with a small plain-text Education or Experience label beside each date, then degree/role immediately followed by field/department, separated by a comma. Derive the label from whether the record comes from `education.json` or `experience.json`; preserve the chronological rail. Allow full dates and long text to wrap on mobile.
+- Keep organization and date on the first line, then degree/role immediately followed by field/department, separated by a comma. Preserve the chronological rail without Education / Experience labels. Allow full dates and long text to wrap on mobile.
 - Journey text and dates use Linux Biolinum; dates retain lining/tabular numerals at 16px. Preserve close line and entry spacing.
 
 ## Optional features
