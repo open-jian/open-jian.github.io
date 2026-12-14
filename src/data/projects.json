@@ -1,0 +1,9 @@
+[
+  {
+    "date": "Open source",
+    "role": "",
+    "title": "VAE Decoder Speedup",
+    "description": "A framework for accelerating the Wan2.2 VAE decoder through channel-width compression, recovery training, and Winograd inference kernels.",
+    "link": "https://github.com/open-jian/vae-decoder-speedup/tree/wan22-amd-width-winograd"
+  }
+]

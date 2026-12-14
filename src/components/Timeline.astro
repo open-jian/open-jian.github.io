@@ -1,0 +1,48 @@
+---
+import Section from "./Section.astro";
+import { homePage } from "../config";
+import education from "../data/education.json";
+import experience from "../data/experience.json";
+
+// The two data files remain the source of truth for dates and qualifications.
+// Only the display is combined; gaps between roles are preserved in the dates.
+const entries = [
+  ...(homePage.sections.education ? education.map((item) => ({
+    ...item, organization: item.school,
+  })) : []),
+  ...(homePage.sections.experience ? experience.map((item) => ({
+    ...item, organization: item.company,
+  })) : []),
+].sort((a, b) => b.startYear - a.startYear);
+---
+
+<div class="reveal">
+  <Section title="My journey" id="journey">
+    <!-- Keep older links to the former sections useful. -->
+    <span id="experience" class="timeline-anchor" aria-hidden="true"></span>
+    <span id="education" class="timeline-anchor" aria-hidden="true"></span>
+    <ol class="timeline" aria-label="Education and work experience, newest first">
+      {entries.map((item) => (
+        <li class:list={["timeline-item", { "timeline-current": item.current }]}>
+          <span class="timeline-node" aria-hidden="true"></span>
+          <div class="timeline-entry">
+            <div class:list={["timeline-logo", `timeline-logo-${item.logoStyle}`]} aria-hidden="true">
+              <img src={item.logo} alt="" width="48" height="48" loading="lazy" />
+            </div>
+            <div class="timeline-copy">
+              <div class="timeline-heading">
+                <h3 class="timeline-organization">
+                  <a href={item.url} title={item.organization}>{item.displayName}</a>
+                </h3>
+                <span class="timeline-date">{item.date}</span>
+              </div>
+              <p class="timeline-role">
+                {item.title}{item.description && <span class="timeline-detail">{`, ${item.description}`}</span>}
+              </p>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </Section>
+</div>

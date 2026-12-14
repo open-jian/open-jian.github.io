@@ -1,0 +1,40 @@
+---
+import { author, homePage } from "../config";
+import { mdInline } from "../utils/content";
+import introRaw from "../data/intro.md?raw";
+import ScholarIcon from "./icons/ScholarIcon.astro";
+import LinkedInIcon from "./icons/LinkedInIcon.astro";
+
+const introParagraphs = introRaw.trim().split(/\n\n+/).filter(Boolean);
+---
+
+<section class="hero" id="about">
+  <div class="content-container">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>{homePage.name}<span class="hero-name-cn">{homePage.nameCn}</span></h1>
+      </div>
+      {author.avatar && (
+        <div class="hero-portrait">
+          <img class="hero-avatar" src={author.avatar} alt={`Portrait of ${author.name}`} width="1000" height="1000" />
+        </div>
+      )}
+      {homePage.sections.aboutMe && introParagraphs.length > 0 && (
+        <div class="hero-intro">
+          {introParagraphs.map((paragraph) => <p set:html={mdInline(paragraph)} />)}
+        </div>
+      )}
+      {(author.email || author.googleScholar || author.linkedin) && (
+        <div class="hero-contact">
+          {author.email && <span class="hero-email">E-mail: <a href={`mailto:${author.email}`}>{author.email}</a></span>}
+          {(author.googleScholar || author.linkedin) && (
+            <span class="hero-profile-links">
+              {author.googleScholar && <a href={author.googleScholar} aria-label="Google Scholar profile" title="Google Scholar" target="_blank" rel="noopener noreferrer"><ScholarIcon /></a>}
+              {author.linkedin && <a href={author.linkedin} aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer"><LinkedInIcon /></a>}
+            </span>
+          )}
+        </div>
+      )}
+    </div>
+  </div>
+</section>

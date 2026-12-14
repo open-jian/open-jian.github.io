@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "2026",
+      "papers": [
+        {
+          "title": "CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing",
+          "venue": "NeurIPS",
+          "authors": "**Jian Xu**, Siyi Wu, Yi Li, Bingzhe Li, Sian Jin, Wei Niu, Sheng Di, Yuede Ji, Miao Yin",
+          "link": "https://neurips.cc/virtual/2026/poster/154162",
+          "image": {
+            "src": "/images/publications/cc-gs.png",
+            "alt": "CC-GS paper Figure 1 compares frustum-based offloading of all visible Gaussians with capacity-bounded block training and cached context for full-image supervision.",
+            "width": 1664,
+            "height": 656
+          }
+        },
+        {
+          "title": "ClunoGS: Compact Language 3D Gaussian Splatting via Unified Optimization",
+          "venue": "arXiv",
+          "authors": "**Jian Xu**, Yi Li, Ying Huang, Siyi Wu, Bingzhe Li, Yuede Ji, Miao Yin",
+          "link": "https://arxiv.org/abs/2610.30013",
+          "image": {
+            "src": "/images/publications/clunogs.png",
+            "alt": "ClunoGS semantic feature visualizations comparing RGB, baseline, semantic-first, compression-first, and unified optimization across three views.",
+            "width": 2010,
+            "height": 866
+          }
+        },
+        {
+          "title": "Splaxel: Efficient Distributed Training of 3D Gaussian Splatting for Large-scale Scene Reconstruction via Pixel-level Communication",
+          "venue": "arXiv",
+          "authors": "Wenqi Jia, Zhewen Hu, Ying Huang, **Jian Xu**, Siyi Wu, Yangming Zhang, Yu Gong, Stavros Kalafatis, Yuke Wang, Wei Niu, Chengming Zhang, Ang Li, Sheng Di, Yuede Ji, Bo Fang, Miao Yin",
+          "link": "https://arxiv.org/abs/2606.18588",
+          "image": {
+            "src": "/images/publications/splaxel.png",
+            "alt": "Splaxel Figure 5 shows two Small City Street views comparing ground truth, opacity-based Gaussian filtering, and regular training with unbounded Gaussians.",
+            "width": 1140,
+            "height": 514
+          }
+        },
+        {
+          "title": "Gaussians on a Diet: High-Quality Memory-Bounded 3D Gaussian Splatting Training",
+          "venue": "arXiv",
+          "authors": "Yangming Zhang, **Jian Xu**, Chaojian Li, Kunxiong Zhu, Wei Niu, Gagan Agrawal, Yang Katie Zhao, Jian Wang, Yingyan Celine Lin, Miao Yin",
+          "link": "https://arxiv.org/abs/2604.20046",
+          "code": "https://github.com/JianWang-CMU/Gaussians-on-a-Diet",
+          "image": {
+            "src": "/images/publications/gaussians-diet.png",
+            "alt": "Gaussians on a Diet compares bicycle renderings and plots PSNR against peak training memory for the proposed method and baselines.",
+            "width": 1924,
+            "height": 568
+          }
+        }
+      ]
+    },
+    {
+      "heading": "2024",
+      "papers": [
+        {
+          "title": "DAF-Net: A Dual-Branch Feature Decomposition Fusion Network with Domain Adaptive for Infrared and Visible Image Fusion",
+          "venue": "arXiv",
+          "authors": "**Jian Xu**, Xin He",
+          "link": "https://arxiv.org/abs/2409.11642",
+          "code": "https://github.com/xujian000/DAF-Net",
+          "image": {
+            "src": "/images/publications/daf-net.png",
+            "alt": "DAF-Net Figure 4 compares infrared and visible inputs with image-fusion results from eight methods, including DAF-Net, with magnified detail insets.",
+            "width": 1581,
+            "height": 643
+          }
+        }
+      ]
+    }
+  ]
+}

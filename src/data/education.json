@@ -1,0 +1,38 @@
+[
+  {
+    "date": "Jan 2025 – Present",
+    "title": "Ph.D. Student",
+    "school": "University of Texas at Arlington",
+    "description": "Computer Science and Engineering",
+    "startYear": 2025,
+    "displayName": "UT Arlington",
+    "logo": "/images/organizations/uta.svg",
+    "logoStyle": "seal",
+    "url": "https://www.uta.edu/",
+    "current": true
+  },
+  {
+    "date": "Sep 2017 – Jun 2020",
+    "title": "Master's Degree",
+    "school": "University of Electronic Science and Technology of China (UESTC)",
+    "description": "Communication and Information Systems",
+    "startYear": 2017,
+    "displayName": "UESTC",
+    "logo": "/images/organizations/uestc.svg",
+    "logoStyle": "seal",
+    "url": "https://en.uestc.edu.cn/",
+    "current": false
+  },
+  {
+    "date": "Sep 2013 – Jun 2017",
+    "title": "Bachelor's Degree",
+    "school": "Nanchang University",
+    "description": "Communication Engineering",
+    "startYear": 2013,
+    "displayName": "Nanchang University",
+    "logo": "/images/organizations/nanchang.svg",
+    "logoStyle": "seal",
+    "url": "https://english.ncu.edu.cn/",
+    "current": false
+  }
+]

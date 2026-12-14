@@ -1,0 +1,12 @@
+[
+  {
+    "label": "Spatial AI",
+    "title": "Spatial intelligence",
+    "description": "Current work focuses on geometric consistency in world models for robotics."
+  },
+  {
+    "label": "Efficient ML",
+    "title": "Model efficiency",
+    "description": "Current work focuses on inference efficiency in world models for robotics."
+  }
+]

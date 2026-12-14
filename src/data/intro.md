@@ -1,0 +1,1 @@
+I am a Ph.D. student in Computer Science and Engineering at the [University of Texas at Arlington](https://www.uta.edu/). My research interests lie in **spatial intelligence** and **model efficiency**, with a current focus on geometric consistency and efficient inference in world models for robotics.

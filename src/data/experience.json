@@ -1,0 +1,26 @@
+[
+  {
+    "date": "Jul 2021 – Jan 2024",
+    "title": "JavaScript Software Engineer",
+    "company": "RingCentral",
+    "description": "",
+    "startYear": 2021,
+    "displayName": "RingCentral",
+    "logo": "/images/organizations/ringcentral.svg",
+    "logoStyle": "seal",
+    "url": "https://www.ringcentral.com/",
+    "current": false
+  },
+  {
+    "date": "Jun 2020 – Jul 2021",
+    "title": "Java Backend Developer",
+    "company": "Alibaba Group",
+    "description": "",
+    "startYear": 2020,
+    "displayName": "Alibaba Group",
+    "logo": "/images/organizations/alibaba.svg",
+    "logoStyle": "seal",
+    "url": "https://www.alibabagroup.com/",
+    "current": false
+  }
+]
