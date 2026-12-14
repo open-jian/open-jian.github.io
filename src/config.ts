@@ -5,7 +5,7 @@
 
 export const site = {
   title: "JIAN XU",
-  description: "Jian Xu — Ph.D. student in Computer Science and Engineering at the University of Texas at Arlington. Research interests: spatial intelligence and model efficiency, with a current focus on geometric consistency and efficient inference in world models for robotics.",
+  description: "Jian Xu — Ph.D. student in Computer Science and Engineering at the University of Texas at Arlington. Research interests: spatial intelligence and model efficiency. Current work focuses on geometric challenges and inference efficiency in world models, particularly those for robotics.",
   /** Your GitHub Pages URL, with no trailing slash. Must not contain "yourname". */
   url: "https://open-jian.github.io",
   lang: "en",
