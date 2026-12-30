@@ -29,28 +29,28 @@ The favicon uses the same `author.avatar` source as the portrait. Configure it a
 
 ## Publications
 
-Keep the five verified entries and complete author order, bolding only Jian Xu. Follow status and exclusion decisions in `PUBLICATION-SOURCES.md`. The enclosing `sections[].heading` supplies the four-digit year for each venue line; omit year group headings and keep the year out of `venue`. Render venue and year on a separate line above the title. Conference labels such as `NeurIPS 2026` use 16px bold blue. Entries with `venue: "arXiv"` display `Preprint · arXiv 2026` in 16px regular muted text; this does not change their publication status. Follow with the black bold title and authors. Allow natural wrapping and do not repeat the venue inside the title or below the authors. This replaces the inline bracketed-prefix layout.
+Keep the four selected 3D Gaussian Splatting entries and complete author order, bolding only Jian Xu. Follow status and exclusion decisions in `PUBLICATION-SOURCES.md`. The enclosing `sections[].heading` supplies the four-digit year for each venue line; omit year group headings and keep the year out of `venue`. Render venue and year on a separate line above the title. Conference labels such as `NeurIPS 2026` use 16px bold blue. Entries with `venue: "arXiv"` display `Preprint · arXiv 2026` in 16px regular muted text; this does not change their publication status. Follow with the black bold title and authors. Allow natural wrapping and do not repeat the venue inside the title or below the authors. This replaces the inline bracketed-prefix layout.
 
-Example record in the `2024` section:
+The `2026` section includes this record.
 
 ```json
 {
-  "title": "DAF-Net: A Dual-Branch Feature Decomposition Fusion Network with Domain Adaptive for Infrared and Visible Image Fusion",
+  "title": "Gaussians on a Diet: High-Quality Memory-Bounded 3D Gaussian Splatting Training",
   "venue": "arXiv",
-  "authors": "**Jian Xu**, Xin He",
-  "link": "https://arxiv.org/abs/2409.11642",
-  "code": "https://github.com/xujian000/DAF-Net",
+  "authors": "Yangming Zhang, **Jian Xu**, Chaojian Li, Kunxiong Zhu, Wei Niu, Gagan Agrawal, Yang Katie Zhao, Jian Wang, Yingyan Celine Lin, Miao Yin",
+  "link": "https://arxiv.org/abs/2604.20046",
+  "code": "https://github.com/JianWang-CMU/Gaussians-on-a-Diet",
   "image": {
-    "src": "/images/publications/daf-net.png",
-    "alt": "DAF-Net network overview with infrared and visible inputs, shared feature encoders, detail and base branches, MK-MMD alignment, fusion layers, and a decoder.",
-    "width": 1600,
-    "height": 900
+    "src": "/images/publications/gaussians-diet.png",
+    "alt": "Gaussians on a Diet compares bicycle renderings and plots PSNR against peak training memory for the proposed method and baselines.",
+    "width": 1924,
+    "height": 568
   }
 }
 ```
 
 - `link` is the verified paper destination for the title and figure links. CC-GS uses its official NeurIPS paper/poster record; arXiv entries use their abstract records. Do not label lab listings as direct Paper/PDF resources.
-- `code` and `project` are optional verified resource URLs that may remain in the data for future use, even though no resource buttons are displayed. Currently verified code URLs exist only for Gaussians on a Diet and DAF-Net; no project URL is verified, so omit that field.
+- `code` and `project` are optional verified resource URLs that may remain in the data for future use, even though no resource buttons are displayed. Only Gaussians on a Diet has a verified code URL. Leave the project field empty unless an official URL is verified.
 - `image` contains a local URL, descriptive alt text, and intrinsic pixel dimensions. Preserve the complete scientific figure and natural aspect ratio. Record its source version, URL, extraction, and checksum in `PUBLICATION-IMAGES.md`; do not redraw, fabricate, stretch, or substitute unrelated images.
 - `paperId` is an optional Scholar `author_pub_id`. Citation fetching remains disabled.
 

@@ -33,10 +33,10 @@ Jian Xu's English academic homepage, based on Feiye and Astro 5. Preserve verifi
 
 ## Publications
 
-- Preserve the five verified entries, newest first, complete author order, and only Jian Xu bolded. Do not infer contribution markers or conference acceptance.
+- Preserve the four selected 3D Gaussian Splatting entries, newest first, complete author order, and only Jian Xu bolded. Do not infer contribution markers or conference acceptance.
 - Keep preprints distinct from conference papers. Omit year group headings. Give the venue and four-digit year a separate line above the paper title: conference labels such as `NeurIPS 2026` use 16px bold blue; preprints such as `Preprint · arXiv 2026` use 16px regular muted text. Keep the title black and bold on the next line, followed by authors. Allow natural wrapping; do not repeat the venue inside the title or beneath the authors. This replaces the earlier inline bracketed-prefix layout.
 - Desktop rows use a 220px figure column, a 28px gap, and text. At widths up to 40rem, put the figure above the text. Show complete scientific figures at natural proportions without stretching or fabricated replacements.
-- Use original paper figures rather than poster screenshots. CC-GS uses the authored manuscript's Figure 1; Splaxel uses arXiv v2 Figure 5 and DAF-Net uses arXiv v1 Figure 4, explicitly selected by the owner. Sources and processing are recorded in `docs/PUBLICATION-IMAGES.md`.
+- Use original paper figures rather than poster screenshots. CC-GS uses the authored manuscript's Figure 1; Splaxel uses arXiv v2 Figure 5, explicitly selected by the owner. Sources and processing are recorded in `docs/PUBLICATION-IMAGES.md`.
 - Titles and figures link to verified paper destinations. Do not display a Paper/Code/Project resource-button row. Keep verified `code` and `project` URLs in the publication data for possible future use; missing URLs remain absent. This replaces the earlier request to show resource buttons.
 - Keep the standalone Scholar link below the list omitted. Scholar citations remain disabled.
 - Records: `src/data/publications.json`; authors, status, links, and exclusions: `docs/PUBLICATION-SOURCES.md`; figure provenance and processing: `docs/PUBLICATION-IMAGES.md`.

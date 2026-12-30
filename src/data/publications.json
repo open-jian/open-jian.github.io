@@ -53,24 +53,6 @@
           }
         }
       ]
-    },
-    {
-      "heading": "2024",
-      "papers": [
-        {
-          "title": "DAF-Net: A Dual-Branch Feature Decomposition Fusion Network with Domain Adaptive for Infrared and Visible Image Fusion",
-          "venue": "arXiv",
-          "authors": "**Jian Xu**, Xin He",
-          "link": "https://arxiv.org/abs/2409.11642",
-          "code": "https://github.com/xujian000/DAF-Net",
-          "image": {
-            "src": "/images/publications/daf-net.png",
-            "alt": "DAF-Net Figure 4 compares infrared and visible inputs with image-fusion results from eight methods, including DAF-Net, with magnified detail insets.",
-            "width": 1581,
-            "height": 643
-          }
-        }
-      ]
     }
   ]
 }
